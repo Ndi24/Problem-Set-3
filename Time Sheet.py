@@ -49,12 +49,12 @@ def days_with_insuffcient_hours(hours):
 # User input of daily hours
 weekly_hours = get_hours()
 
-print("----------------------------------------------------------------------")
+print("---------------------------------------------------------------------")
 
 # Display day with most hours
 day_most_hours(weekly_hours)
 
-print("----------------------------------------------------------------------")
+print("---------------------------------------------------------------------")
 
 # Display total hours
 total_hours = total_hours_calculation(weekly_hours)

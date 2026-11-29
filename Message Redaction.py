@@ -18,6 +18,7 @@ def remove_letters(user_phrase, letters):
             redacted_phrase += character
     return redacted_phrase, count
 
+
 # Main program
 while True:
 

@@ -52,6 +52,7 @@ def assign_prizes(guides, cookie_boxes_sold, average):
 
         print(f"{guides[x]:<16}- {prize}")
 
+
 # Main
 # Getting guies names and amount of boxes sold
 guides, cookie_boxes_sold = get_guides_and_sales()
